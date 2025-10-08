@@ -1,0 +1,77 @@
+id,location,confidence,rationale
+0,"Minneapolis, MN",0.95,No specific location given; city/state only.
+1,"Minneapolis, MN",0.95,No specific location given; city/state only.
+2,"Minneapolis, MN",0.95,No specific incident location given; city/state only.
+3,"Minneapolis, MN",0.95,No specific incident location given; city/state only.
+4,"Minneapolis, MN",0.95,No specific incident location given; city/state only.
+5,"Minneapolis, MN",0.95,No specific location given; city/state only.
+6,"Minneapolis, MN",0.95,No specific location given; city/state only.
+7,"Minneapolis, MN",0.95,No specific location given; city/state only.
+8,"Minneapolis, MN",0.95,No specific location given; city/state only.
+9,"Minneapolis, MN",0.95,No specific location given; city/state only.
+10,"Minneapolis, MN",0.95,No specific location given; city/state only.
+11,,0.0,json_parse_error
+12,"Minneapolis, MN",0.95,No specific location given; city/state only.
+13,"Minneapolis, MN",0.95,No specific location given; city/state only.
+14,"Minneapolis, MN",0.95,No specific location given; city/state only.
+15,"Minneapolis, MN",0.95,No specific location given; city/state only.
+16,"Minneapolis, MN",0.95,City name given; no street or neighborhood specified.
+17,"Minneapolis, MN",0.95,No specific location given; city/state only.
+18,"Minneapolis, MN",0.95,No specific location given; city/state only.
+19,"Minneapolis, MN",0.95,No specific location given; city/state only.
+20,"Minneapolis, MN",0.95,No specific location given; city/state only.
+21,"Minneapolis, MN",0.95,No specific location given; city/state only.
+22,"Minneapolis, MN",0.95,No specific location given; city/state only.
+23,"Minneapolis, MN",0.95,No specific location given; city/state only.
+24,City of Mineapolis,0.5,No specific location given; city only.
+25,"Minneapolis, MN",0.95,No specific location given; city/state only.
+26,"Minneapolis, MN",0.95,No specific location given; city/state only.
+27,"Minneapolis, MN",0.95,No specific location given; city/state only.
+28,"Minneapolis, MN",0.95,No specific location given; city/state only.
+29,"Minneapolis, MN",0.95,No specific location given; city/state only.
+30,"Minneapolis, MN",0.95,No specific location given; city/state only.
+31,"Minneapolis, MN",0.95,No specific location given; city/state only.
+32,"Minneapolis, MN",0.95,No specific location given; city/state only.
+33,"Minneapolis, MN",0.95,No specific incident location given; city/state only.
+34,"Minneapolis, MN",0.95,No specific location given; city/state only.
+35,"Minneapolis, MN",0.95,No specific location given; city/state only.
+36,"Minneapolis, MN",0.95,No specific location given; city/state only.
+37,Minnesota,0.99,No specific location mentioned; only state.
+38,"Minnesota State Fair Police Department, Minneapolis, MN",0.95,Specific location mentioned as the chief law enforcement officer for this department.
+39,"St. Paul, MN",0.95,No specific incident location given; city/state only.
+40,"St. Paul, MN",0.95,No specific street given; city/state only.
+41,Minnesota,0.95,No specific location given; state only.
+42,"Prior Lake, MN",0.95,License address given; most specific location is the city.
+43,Minnesota,0.95,No specific location given; state only.
+44,,0.0,json_parse_error
+45,,0.0,empty_text
+46,"Hennepin County, MN",0.95,Specific county mentioned in court case.
+47,Minnesota,0.99,No specific location given; state only.
+48,,0.0,json_parse_error
+49,,0.0,json_parse_error
+50,"Ely, MN",0.95,City mentioned as where the police officer is based.
+51,,0.0,json_parse_error
+52,"Minneapolis, MN",0.95,No specific street mentioned; city/state only.
+53,"St. Paul, MN",0.95,No specific incident location given; city/state only.
+54,"Little Canada, MN",0.95,License address given; most specific location found.
+55,"St. Paul, MN",0.95,No specific incident location given; city/state only.
+56,Minnesota,0.99,No specific location given; state only.
+57,"Clay County, MN",0.95,No specific street given; county only.
+58,Clay County,0.85,Misconduct charge occurred in Clay County.
+59,"St. Paul, MN",0.95,No specific street given; city/state only.
+60,"Watonwan County, MN",0.95,No specific street given; county/state only.
+61,Minnesota,0.95,No specific location given; state only.
+62,"Minneapolis, MN",0.95,Stop occurred at the intersection in Minneapolis.
+63,"St. Paul, MN",0.95,No specific incident location given; city/state only.
+64,,0.0,json_parse_error
+65,"St. Paul, MN",0.95,No specific incident location given; city/state only.
+66,Minnesota,0.95,No specific location given; state only.
+67,"Pequot Lakes, MN",0.95,Meeting occurred at the city hall in Pequot Lakes.
+68,"Pequot Lakes, MN",0.95,Meeting occurred at the city hall in Pequot Lakes.
+69,"Stillwater, MN",0.99,No specific incident location given; city/state only.
+70,Minnesota,0.99,No specific location given; state only.
+71,"St. Paul, MN",0.95,No specific street given; city/state only.
+72,"Eden Prairie, MN",0.95,Specific city mentioned; no street given.
+73,"Eden Prairie, MN",0.95,City name given; no street specified.
+74,Minnesota,0.99,No specific location given; state only.
+75,"The text does not contain a specific question to answer, but it appears to be a meeting minutes document from the Osseo City Council. However, I can extract some information and provide a response in the requested format",0.8,"Based on the content of the document, I can identify several key points that may be relevant to answering a question or providing information."
